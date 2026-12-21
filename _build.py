@@ -235,6 +235,7 @@ write("libros-catolicos-gratis.html", "Catálogo de libros católicos | El depó
 
 # ---------------- DONACIONES ----------------
 don = f"""
+<div class="banner"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></div>
 <section class="page-hero plain">
   <div class="wrap narrow">
     <h1 class="display reveal">Donaciones</h1>
