@@ -175,3 +175,79 @@ p{margin:0 0 1.1em}
 @media (max-width:560px){.banner img{aspect-ratio:3/1}}
 
 .banner a{display:block}.banner img{max-height:190px}
+
+/* ===== redes ===== */
+.ico{width:20px;height:20px;flex:none;transition:transform .2s var(--ease)}
+.topbar{background:#140c0a}
+.soc-mini{display:flex;gap:2px;align-items:center}
+.topbar .soc-mini{justify-content:flex-end;padding:2px 0}
+.soc-mini a{display:grid;place-items:center;width:36px;height:36px;color:#cdbfa8;transition:color .18s ease,transform 160ms var(--ease)}
+.soc-mini a:active{transform:scale(.92)}
+.soc-foot{justify-content:center;flex-wrap:wrap}.soc-foot a{color:var(--gold-l);width:44px;height:44px}.soc-foot .ico{width:22px;height:22px}
+.soc-card{margin-top:14px}.soc-card a{color:var(--wine)}
+@media (hover:hover) and (pointer:fine){.soc-mini a:hover{color:var(--gold-l)}.soc-card a:hover{color:var(--gold)}.soc-mini a:hover .ico{transform:translateY(-2px)}}
+.soc{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px}
+.soc a{display:inline-flex;align-items:center;gap:12px;padding:14px 24px;min-width:160px;background:#fffaf0;border:1.5px solid var(--wine);color:var(--wine);text-decoration:none;font:600 .8rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;transition:transform 160ms var(--ease),background .2s ease,color .2s ease,opacity .55s var(--ease)}
+.soc a:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.soc a:hover{background:var(--wine);color:#fff}.soc a:hover .ico{transform:translateY(-2px) scale(1.08)}}
+
+/* ===== donaciones: Mercado Pago ===== */
+.pay{grid-template-columns:1fr 1fr}.paycard.wide{grid-column:1/-1}
+.amts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.amts a{display:block;text-decoration:none;border:1.5px solid var(--line);padding:16px 18px;background:var(--bg);transition:transform 160ms var(--ease),border-color .2s ease,background .2s ease}
+.amts a:active{transform:scale(.97)}
+.amts b{display:block;font:700 1.9rem/1 var(--serif);color:var(--wine-d)}
+.amts span{font-size:.82rem;color:var(--muted)}
+@media (hover:hover) and (pointer:fine){.amts a:hover{border-color:var(--gold);background:#fffaf0;transform:translateY(-3px)}}
+
+/* ===== movimiento ===== */
+.motes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero,.sec-dark{position:relative;overflow:hidden}
+.hero>.wrap,.sec-dark>.wrap{position:relative;z-index:1}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.16;z-index:0}
+
+/* banner: barrido de luz único + zoom lentísimo */
+.banner{position:relative;overflow:hidden}
+.banner img{animation:bslow 22s ease-in-out infinite alternate}
+.banner::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(217,178,94,.25) 50%,transparent 58%);transform:translateX(-110%);animation:sweep 2.6s var(--ease) .5s 1 forwards}
+@keyframes sweep{to{transform:translateX(110%)}}
+@keyframes bslow{from{transform:scale(1)}to{transform:scale(1.04)}}
+
+/* progreso de lectura */
+.site-header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--gold);transform:scaleX(var(--p,0));transform-origin:left}
+
+/* titulares palabra a palabra */
+.js .w{display:inline-block;opacity:0;filter:blur(6px);transform:translateY(.3em);animation:wd .9s var(--ease) forwards;animation-delay:calc(var(--i)*85ms + 120ms)}
+@keyframes wd{to{opacity:1;filter:none;transform:none}}
+
+/* filete dorado bajo los h2 */
+.js h2.reveal::after{content:"";display:block;width:56px;height:2px;background:var(--gold);margin-top:.4em;transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease) .3s}
+.js h2.reveal.in::after{transform:none}
+.center h2::after,.intro h2::after{margin-inline:auto;transform-origin:center}
+
+/* arco: Ken Burns + parallax */
+.arch{translate:0 var(--py,0px)}
+.arch img{animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.1) translateY(-1.5%)}}
+.page-hero{background-position:center calc(50% + var(--py,0px))}
+.sec-dark{background:radial-gradient(ellipse at 20% 0,#6b1d27 0,transparent 55%),radial-gradient(ellipse at 90% 100%,#5a1620 0,transparent 50%),var(--wine-d);background-size:140% 140%;animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:0 0}to{background-position:100% 100%}}
+
+/* tira de portadas */
+.loop{display:block;overflow:hidden;padding:26px 0;background:var(--bg2);border-block:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.loop-track{display:flex;gap:22px;width:max-content;animation:loop 90s linear infinite}
+.loop img{width:120px;height:160px;object-fit:cover;border:1px solid var(--line);box-shadow:0 10px 20px -14px rgba(63,16,23,.5)}
+.loop:hover .loop-track{animation-play-state:paused}
+@keyframes loop{to{transform:translateX(-50%)}}
+
+/* inclinación de portadas y anillo del play */
+.cover{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.play::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #fff;opacity:0}
+@media (hover:hover) and (pointer:fine){.vcard:hover .play::before{animation:ring 1.2s var(--ease) infinite}}
+@keyframes ring{from{transform:scale(1);opacity:.7}to{transform:scale(1.7);opacity:0}}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:-3px;height:3px;width:100%;background:var(--wine);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+@media (hover:hover) and (pointer:fine){.card:hover::before{transform:none}}
+
+@media (max-width:560px){.pay,.amts{grid-template-columns:1fr}.soc a{min-width:calc(50% - 7px);padding:14px 14px}.soc-mini a{width:40px}}
+@media (prefers-reduced-motion:reduce){.banner img,.banner::after,.arch img,.sec-dark,.loop-track{animation:none}.js .w{animation:none;opacity:1;filter:none;transform:none}.cover{transition:none}.loop{overflow-x:auto}}

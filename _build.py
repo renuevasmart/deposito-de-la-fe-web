@@ -7,6 +7,31 @@ NAV = [("index.html", "Inicio"), ("libros-catolicos-gratis.html", "Libros catól
        ("donaciones.html", "Donaciones"), ("quienes-somos.html", "Quienes somos"),
        ("contacto.html", "Contacto"), (O + "/noticias-y-articulos/", "Noticias y Artículos")]
 
+ICONS = {
+ "youtube": '<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
+ "telegram": '<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
+ "x": '<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+ "instagram": '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>',
+ "facebook": '<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>',
+ "tiktok": '<svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>',
+ "playbooks": '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h12.5a1.5 1.5 0 0 1 1.5 1.5v15H6.5A1.5 1.5 0 0 1 5 18.5z"/><path d="M5 18.5A1.5 1.5 0 0 1 6.5 17H19"/></svg>',
+}
+SOC = [("youtube", "YouTube", "https://www.youtube.com/@eldepositodelafe"),
+       ("telegram", "Telegram", "https://t.me/eldepositodelafe"),
+       ("x", "X", "https://x.com/depositodelafe"),
+       ("instagram", "Instagram", "https://instagram.com/eldepositodelafe"),
+       ("facebook", "Facebook", "https://facebook.com/eldepositodelafe"),
+       ("tiktok", "TikTok", "https://www.tiktok.com/@eldepositodelafe")]
+PLAYBOOKS_URL = ""   # pendiente: el cliente no ha dado el enlace
+if PLAYBOOKS_URL: SOC.append(("playbooks", "Playbooks", PLAYBOOKS_URL))
+
+def soc_mini():
+    return "".join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}" title="{n}">{ICONS[k]}</a>' for k, n, u in SOC)
+def soc_big():
+    return '<div class="soc">' + "".join(f'<a class="reveal" href="{u}" target="_blank" rel="noopener">{ICONS[k]}<span>{n}</span></a>' for k, n, u in SOC) + '</div>'
+
+COVERS = sorted(f for f in os.listdir("assets/libros"))
+
 def page(fname, title, desc, body, active):
     nav = ""
     for href, label in NAV:
@@ -29,6 +54,7 @@ def page(fname, title, desc, body, active):
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="topbar"><div class="wrap soc-mini">{soc_mini()}</div></div>
 <div class="banner"><a href="index.html"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></a></div>
 <header class="site-header">
   <div class="wrap bar">
@@ -44,6 +70,7 @@ def page(fname, title, desc, body, active):
   <div class="wrap foot">
     <img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="" width="64" height="64">
     <nav aria-label="Pie">{nav}</nav>
+    <div class="soc-mini soc-foot">{soc_mini()}</div>
     <p class="credit">Web diseñada por Renueva Smart</p>
   </div>
 </footer>
@@ -71,8 +98,12 @@ vcards = "".join(
  f'<a class="vcard reveal" href="https://www.youtube.com/watch?v={i}" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/{i}/mqdefault.jpg" alt="" width="320" height="180"><span class="play" aria-hidden="true"></span></span><span class="vt">{e(t)}</span></a>'
  for i, t in videos)
 
+loop = "".join(f'<img src="assets/libros/{c}" alt="" loading="lazy" width="120" height="160">' for c in COVERS)
+hero_video = '<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/padres-apostolicos.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>' if os.path.exists("assets/hero.mp4") else ""
 home = f"""
 <section class="hero">
+  {hero_video}
+  <canvas class="motes" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
     <div class="hero-text">
       <h1 class="display reveal">EL DEPOSITO DE LA FE</h1>
@@ -82,6 +113,8 @@ home = f"""
     <figure class="arch reveal"><img src="assets/padres-apostolicos.jpg" alt="Padres de la Iglesia" width="980" height="980"></figure>
   </div>
 </section>
+
+<a class="loop" href="libros-catolicos-gratis.html" aria-label="Libros católicos"><div class="loop-track">{loop}{loop}</div></a>
 
 <section class="sec">
   <div class="wrap two">
@@ -116,6 +149,7 @@ home = f"""
 </section>
 
 <section class="sec sec-dark">
+  <canvas class="motes" aria-hidden="true"></canvas>
   <div class="wrap center">
     <h2 class="reveal">Mira los videos con los estudios correspondientes!</h2>
     <p class="reveal">En nuestra galería de videos encontrarás todos los videos del canal acompañados de los estudios por escrito que utilizamos en cada uno de los videos. Encontrarás citas bíblicas, apologética patrística, declaraciones de papas y de diversos concilios.</p>
@@ -135,6 +169,13 @@ home = f"""
         <a class="more" href="{O}/el-deposito-de-la-fe-y-tradicion-apostolica/" target="_blank" rel="noopener">Leer más</a>
       </div>
     </article>
+  </div>
+</section>
+
+<section class="sec sec-tint">
+  <div class="wrap center">
+    <h2 class="reveal">Redes sociales</h2>
+    {soc_big()}
   </div>
 </section>
 """
@@ -245,9 +286,15 @@ don = f"""
     <h2 class="reveal">Medios de donación</h2>
     <p class="reveal">Estos son los medios que de momento estamos utilizando para recibir donaciones para aquellos que quieren colaborar con el canal de youtube y este apostolado apologetico. Pueden haber otros y puedes consultarnos por medio de la página de contacto para poder coordinar la recepción de tu ofrenda</p>
     <div class="pay">
-      <a class="paycard reveal" href="https://paypal.me/abdalaleonardo" target="_blank" rel="noopener"><h3>Paypal</h3><span>https://paypal.me/abdalaleonardo</span></a>
-      <a class="paycard reveal" href="https://patreon.com/eldepositodelafe" target="_blank" rel="noopener"><h3>Patreon</h3><span>https://patreon.com/eldepositodelafe</span></a>
-      <div class="paycard reveal"><h3>Western Union</h3><span>Escribir un mail a <a class="ulink" href="mailto:eldepositodelafe@gmail.com">eldepositodelafe@gmail.com</a> o utilizar el formulario de contacto de este website para ponerte en contacto y poder coordinar la recepción de la ofrenda</span></div>
+      <a class="paycard reveal" href="https://paypal.me/abdalaleonardo" target="_blank" rel="noopener"><h3>Paypal</h3><span>paypal.me/abdalaleonardo</span></a>
+      <a class="paycard reveal" href="https://patreon.com/eldepositodelafe" target="_blank" rel="noopener"><h3>Patreon</h3><span>patreon.com/eldepositodelafe</span></a>
+      <div class="paycard wide reveal"><h3>Mercado Pago</h3>
+        <div class="amts">
+          <a href="https://mpago.la/1dUw3MF" target="_blank" rel="noopener"><b>$20000</b><span>mpago.la/1dUw3MF</span></a>
+          <a href="https://mpago.la/1dksLAH" target="_blank" rel="noopener"><b>$10000</b><span>mpago.la/1dksLAH</span></a>
+          <a href="https://mpago.la/1gKuKVE" target="_blank" rel="noopener"><b>$5000</b><span>mpago.la/1gKuKVE</span></a>
+        </div></div>
+      <div class="paycard wide reveal"><h3>Western Union y transferencias bancarias</h3><span>Escribir un mail a <a class="ulink" href="mailto:eldepositodelafe@gmail.com">eldepositodelafe@gmail.com</a> o utilizar el formulario de contacto de este website para ponerte en contacto y poder coordinar la recepción de la ofrenda</span></div>
     </div>
     <blockquote class="verse reveal"><p>Que el catecúmeno comparta sus bienes con quien lo instruye en la palabra.</p><cite>Gálatas 6:6</cite></blockquote>
   </div>
@@ -259,6 +306,12 @@ don = f"""
     <details class="reveal" open><summary>¿Se ofrecen cursos de capacitación?</summary><p>Nos han solicitado que impartamos cursos de formación católica, y nuestro deseo es que el conocimiento que compartimos esté al alcance de todos, no solo de aquellos que estén dispuestos a pagar por ello. Por ello, mucho del contenido que se brinda en este apostolado tiene forma de “curso”, proveyendo abundante material de consulta, tanto en los videos como en esta plataforma web, pero accesible a todos de forma gratuita. Por tanto, aquellos que puedan colaborar económicamente con nuestro apostolado, nos permiten continuar con esta tarea tan demandante, y a la vez, acercar este contenido a aquellos que carecen de los medios económicos para pagar por cursos de capacitación que usualmente cuestan desde varias decenas de dólares hasta algunos cientos de dólares. Cabe aclarar que no tenemos fines económicos en nuestra labor apostólica, sino el de difundir la enseñanza católica de la iglesia primitiva a todos los que deseen acceder a ella.</p></details>
     <details class="reveal" open><summary>¿Se venden productos?</summary><p>Es una práctica común entre youtubers y otros apostolados católicos el vender algun producto como tazas, remeras o algun tipo de merchandising. No realizamos ni vendemos productos puesto que ello demanda tiempo adicional el cual preferimos dedicarlo a este apostolado y generar contenido tanto para la plataforma de youtube como el mantenimiento de este sitio web.</p></details>
     <details class="reveal" open><summary>¿Se cobra por consultoría o asistencia?</summary><p>Con frecuencia dedicamos tiempo a responder emails, mensajes por teléfono o que nos son enviados por facebook o desde el formulario de contacto de nuestra página web. Esto lo hacemos sin costo alguno y sin discriminación de ningún tipo, porque nosotros recibimos este conocimiento de gracia y de gracia la ofrecemos (Mateo 10.8). Sin embargo por razones de tiempo con frecuencia nos vemos limitados a ser breves o priorizar las consultas mas delicadas que pueden afectar la salvación de las almas. Por tanto ciertos temas los respondemos nosotros y otros preferimos derivarlos a sacerdotes quienes tienen una capacitación específica para abordar ciertas temáticas espirituales. </p></details>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap center">
+    <h2 class="reveal">Redes sociales</h2>
+    {soc_big()}
   </div>
 </section>
 """
@@ -282,7 +335,7 @@ qs = """
 write("quienes-somos.html", "Quienes somos | El depósito de la fe", "Apostolado de evangelización a los protestantes y de instrucción a los católicos, iniciado por Leonardo Abdala.", qs, "quienes-somos.html")
 
 # ---------------- CONTACTO ----------------
-ct = """
+ct = f"""
 <section class="page-hero plain">
   <div class="wrap narrow"><h1 class="display reveal">Contacto</h1>
   <p class="lead reveal">Estamos para ayudarte. Cualquier inquietud o sugerencia no dudes en contactarnos. Te responderemos lo más rápido posible.</p></div>
@@ -295,7 +348,7 @@ ct = """
       <label>Mensaje<textarea name="mensaje" rows="6" required></textarea></label>
       <button class="btn" type="submit">Enviar</button>
     </form>
-    <aside class="card reveal"><h3>Contáctanos</h3><p><a class="ulink" href="mailto:eldepositodelafe@gmail.com">eldepositodelafe@gmail.com</a></p></aside>
+    <aside class="card reveal"><h3>Contáctanos</h3><p><a class="ulink" href="mailto:eldepositodelafe@gmail.com">eldepositodelafe@gmail.com</a></p><div class="soc-mini soc-card">{soc_mini()}</div></aside>
   </div>
 </section>
 """
