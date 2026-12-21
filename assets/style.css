@@ -310,3 +310,6 @@ p{margin:0 0 1.1em}
 }
 .menu a{white-space:nowrap}
 @media (min-width:981px) and (max-width:1200px){.menu{gap:18px}.menu a{letter-spacing:.05em}.bar{gap:18px}}
+
+.foot-row{display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap}
+.foot-row img{flex:none}

@@ -78,8 +78,8 @@ def page(fname, title, desc, body, active):
 </section>
 <footer class="site-footer">
   <div class="wrap foot">
-    <img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="" width="64" height="64">
-    <nav aria-label="Pie">{nav}</nav>
+    <div class="foot-row"><img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="" width="52" height="52">
+    <nav aria-label="Pie">{nav}</nav></div>
     <div class="soc-mini soc-foot">{soc_mini()}</div>
     <p class="credit">Web diseñada por Renueva Smart</p>
   </div>
