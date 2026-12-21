@@ -167,7 +167,7 @@ p{margin:0 0 1.1em}
   body{font-size:17px}
   .cards3,.vgrid,.pay,.cards4,.bgrid{grid-template-columns:1fr}
   .bgrid{grid-template-columns:1fr 1fr;gap:18px}
-  .display{font-size:2.6rem}
+  .display{font-size:clamp(1.9rem,9.5vw,2.6rem);overflow-wrap:anywhere}
 }
 
 .banner{background:#0b0807;border-block:2px solid var(--gold)}
