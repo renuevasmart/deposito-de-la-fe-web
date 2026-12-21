@@ -169,3 +169,7 @@ p{margin:0 0 1.1em}
   .bgrid{grid-template-columns:1fr 1fr;gap:18px}
   .display{font-size:2.6rem}
 }
+
+.banner{background:#0b0807;border-block:2px solid var(--gold)}
+.banner img{width:min(1707px,100%);margin-inline:auto;aspect-ratio:1707/282;object-fit:cover;object-position:60% 50%}
+@media (max-width:560px){.banner img{aspect-ratio:3/1}}

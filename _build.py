@@ -82,6 +82,8 @@ home = f"""
   </div>
 </section>
 
+<div class="banner reveal"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></div>
+
 <section class="sec">
   <div class="wrap two">
     <div>
