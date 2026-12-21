@@ -29,6 +29,7 @@ def page(fname, title, desc, body, active):
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="banner"><a href="index.html"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></a></div>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="index.html" aria-label="El Depósito de la Fe, inicio"><img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="El Depósito de la Fe" width="52" height="52"></a>
@@ -81,8 +82,6 @@ home = f"""
     <figure class="arch reveal"><img src="assets/padres-apostolicos.jpg" alt="Padres de la Iglesia" width="980" height="980"></figure>
   </div>
 </section>
-
-<div class="banner reveal"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></div>
 
 <section class="sec">
   <div class="wrap two">
@@ -235,7 +234,6 @@ write("libros-catolicos-gratis.html", "Catálogo de libros católicos | El depó
 
 # ---------------- DONACIONES ----------------
 don = f"""
-<div class="banner"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></div>
 <section class="page-hero plain">
   <div class="wrap narrow">
     <h1 class="display reveal">Donaciones</h1>
@@ -285,7 +283,6 @@ write("quienes-somos.html", "Quienes somos | El depósito de la fe", "Apostolado
 
 # ---------------- CONTACTO ----------------
 ct = """
-<div class="banner"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></div>
 <section class="page-hero plain">
   <div class="wrap narrow"><h1 class="display reveal">Contacto</h1>
   <p class="lead reveal">Estamos para ayudarte. Cualquier inquietud o sugerencia no dudes en contactarnos. Te responderemos lo más rápido posible.</p></div>
