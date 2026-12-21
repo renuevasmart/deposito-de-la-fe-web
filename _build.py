@@ -68,7 +68,7 @@ def page(fname, title, desc, body, active):
 </main>
 <section class="subscribe" aria-labelledby="sub-t">
   <div class="wrap sub-grid">
-    <div><h2 id="sub-t" class="reveal">Suscríbete gratis</h2><p class="reveal">Déjanos tu correo electrónico.</p></div>
+    <div><h2 id="sub-t" class="reveal">¿Quieres enterarte de nuestras novedades?</h2><p class="reveal">Suscríbete gratis con tu correo electrónico.</p></div>
     <form class="sub-form reveal" id="sub" novalidate data-endpoint="">
       <label class="sr" for="sub-mail">Correo electrónico</label>
       <input id="sub-mail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
