@@ -66,6 +66,17 @@ def page(fname, title, desc, body, active):
 <main id="contenido">
 {body}
 </main>
+<section class="subscribe" aria-labelledby="sub-t">
+  <div class="wrap sub-grid">
+    <div><h2 id="sub-t" class="reveal">Suscríbete gratis</h2><p class="reveal">Déjanos tu correo electrónico.</p></div>
+    <form class="sub-form reveal" id="sub" novalidate data-endpoint="">
+      <label class="sr" for="sub-mail">Correo electrónico</label>
+      <input id="sub-mail" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+      <button class="btn btn-gold" type="submit">Suscribirme</button>
+      <p class="sub-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
 <footer class="site-footer">
   <div class="wrap foot">
     <img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="" width="64" height="64">
@@ -100,6 +111,8 @@ vcards = "".join(
 
 loop = "".join(f'<img src="assets/libros/{c}" alt="" loading="lazy" width="120" height="160">' for c in COVERS)
 hero_video = '<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/padres-apostolicos.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>' if os.path.exists("assets/hero.mp4") else ""
+foto = os.path.exists("assets/leonardo.png")
+retrato = '<figure class="retrato reveal"><img src="assets/leonardo.png" alt="Leonardo Abdala" width="800" height="1000"></figure>' if foto else ""
 home = f"""
 <section class="hero">
   {hero_video}
@@ -154,6 +167,20 @@ home = f"""
     <h2 class="reveal">Mira los videos con los estudios correspondientes!</h2>
     <p class="reveal">En nuestra galería de videos encontrarás todos los videos del canal acompañados de los estudios por escrito que utilizamos en cada uno de los videos. Encontrarás citas bíblicas, apologética patrística, declaraciones de papas y de diversos concilios.</p>
     <div class="actions reveal"><a class="btn btn-gold" href="{O}/videos/" target="_blank" rel="noopener">Entra a ver la galería!</a></div>
+  </div>
+</section>
+
+<section class="presenta{'' if foto else ' sin-foto'}">
+  <div class="wrap presenta-grid">
+    <div class="presenta-txt">
+      <p class="eyebrow reveal">Presenta</p>
+      <h2 class="reveal">Leonardo Abdala</h2>
+      <p class="reveal">El depósito de la fe es un apostolado de evangelización a los protestantes y de instrucción a los católicos, iniciado por el ex predicador bautista Leonardo Abdala.</p>
+      <p class="reveal">El camino de conversión de Leonardo Abdala pasó por las etapas del ateísmo durante 21 años, luego otros 21 años en 2 denominaciones protestantes diferentes y cuando estaba estudiando la reforma y su teología se encontró con los padres de la iglesia. Al estudiarlos, encontró que enseñaban las doctrinas católicas y que la iglesia católica no se había corrompido con Constantino por lo cual luego de algunos años de estudiar el tema fue recibido en la iglesia católica en plena comunión él y su familia.</p>
+      <p class="reveal">El conocimiento de los padres de la iglesia lo motivó a emprender un viaje de evangelización a los protestantes que desconocen cuales eran las verdaderas doctrinas apostólicas.</p>
+      <div class="actions reveal"><a class="btn btn-ghost" href="quienes-somos.html">Quienes somos</a></div>
+    </div>
+    {retrato}
   </div>
 </section>
 

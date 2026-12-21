@@ -62,6 +62,20 @@
       requestAnimationFrame(draw);}
     new IntersectionObserver(function(es){var v=es[0].isIntersecting; if(v&&!on){on=true;requestAnimationFrame(draw);} else if(!v) on=false;}).observe(cv);
   });}
+  // suscripción gratuita: envía a data-endpoint si existe; sin endpoint es solo demostración
+  var sf=d.getElementById('sub');
+  if(sf){
+    sf.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var m=sf.querySelector('.sub-msg'), em=sf.email;
+      if(!em.checkValidity()||!em.value){m.textContent='Escribe un correo válido.';em.focus();return;}
+      var ep=sf.getAttribute('data-endpoint');
+      if(!ep){m.textContent='Gracias, quedas suscrito.';sf.reset();return;}
+      fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:em.value})})
+        .then(function(r){m.textContent=r.ok?'Gracias, quedas suscrito.':'No se pudo enviar. Inténtalo de nuevo.';if(r.ok)sf.reset();})
+        .catch(function(){m.textContent='No se pudo enviar. Inténtalo de nuevo.';});
+    });
+  }
   // formulario de contacto: abre el correo con el mensaje (demo, no se envía nada)
   var f=d.getElementById('form');
   if(f){
