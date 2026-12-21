@@ -54,13 +54,12 @@ def page(fname, title, desc, body, active):
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<div class="topbar"><div class="wrap soc-mini">{soc_mini()}</div></div>
-<div class="banner"><a href="index.html"><img src="assets/banner-canal.jpg" alt="El Depósito de la Fé" width="1707" height="282"></a></div>
 <header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="index.html" aria-label="El Depósito de la Fe, inicio"><img src="assets/el-deposito-de-la-fe-marca-de-agua.png" alt="El Depósito de la Fe" width="52" height="52"></a>
     <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-    <nav id="menu" class="menu" aria-label="Principal">{nav}</nav>
+    <nav id="menu" class="menu" aria-label="Principal">{nav}<div class="soc-mini soc-menu">{soc_mini()}</div></nav>
+    <div class="soc-mini soc-head">{soc_mini()}</div>
   </div>
 </header>
 <main id="contenido">
@@ -199,12 +198,6 @@ home = f"""
   </div>
 </section>
 
-<section class="sec sec-tint">
-  <div class="wrap center">
-    <h2 class="reveal">Redes sociales</h2>
-    {soc_big()}
-  </div>
-</section>
 """
 write("index.html", "El depósito de la fe. Apologética católica y patrística",
       "El apostolado EL DEPOSITO DE LA FE utiliza la apologética católica y la apologética patrística para enseñar las evidencias bíblicas, patrísticas, históricas y arqueológicas.",
@@ -333,12 +326,6 @@ don = f"""
     <details class="reveal" open><summary>¿Se ofrecen cursos de capacitación?</summary><p>Nos han solicitado que impartamos cursos de formación católica, y nuestro deseo es que el conocimiento que compartimos esté al alcance de todos, no solo de aquellos que estén dispuestos a pagar por ello. Por ello, mucho del contenido que se brinda en este apostolado tiene forma de “curso”, proveyendo abundante material de consulta, tanto en los videos como en esta plataforma web, pero accesible a todos de forma gratuita. Por tanto, aquellos que puedan colaborar económicamente con nuestro apostolado, nos permiten continuar con esta tarea tan demandante, y a la vez, acercar este contenido a aquellos que carecen de los medios económicos para pagar por cursos de capacitación que usualmente cuestan desde varias decenas de dólares hasta algunos cientos de dólares. Cabe aclarar que no tenemos fines económicos en nuestra labor apostólica, sino el de difundir la enseñanza católica de la iglesia primitiva a todos los que deseen acceder a ella.</p></details>
     <details class="reveal" open><summary>¿Se venden productos?</summary><p>Es una práctica común entre youtubers y otros apostolados católicos el vender algun producto como tazas, remeras o algun tipo de merchandising. No realizamos ni vendemos productos puesto que ello demanda tiempo adicional el cual preferimos dedicarlo a este apostolado y generar contenido tanto para la plataforma de youtube como el mantenimiento de este sitio web.</p></details>
     <details class="reveal" open><summary>¿Se cobra por consultoría o asistencia?</summary><p>Con frecuencia dedicamos tiempo a responder emails, mensajes por teléfono o que nos son enviados por facebook o desde el formulario de contacto de nuestra página web. Esto lo hacemos sin costo alguno y sin discriminación de ningún tipo, porque nosotros recibimos este conocimiento de gracia y de gracia la ofrecemos (Mateo 10.8). Sin embargo por razones de tiempo con frecuencia nos vemos limitados a ser breves o priorizar las consultas mas delicadas que pueden afectar la salvación de las almas. Por tanto ciertos temas los respondemos nosotros y otros preferimos derivarlos a sacerdotes quienes tienen una capacitación específica para abordar ciertas temáticas espirituales. </p></details>
-  </div>
-</section>
-<section class="sec">
-  <div class="wrap center">
-    <h2 class="reveal">Redes sociales</h2>
-    {soc_big()}
   </div>
 </section>
 """
