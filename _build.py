@@ -110,11 +110,11 @@ vcards = "".join(
  for i, t in videos)
 
 loop = "".join(f'<img src="assets/libros/{c}" alt="" loading="lazy" width="120" height="160">' for c in COVERS)
-hero_video = '<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/padres-apostolicos.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>' if os.path.exists("assets/hero.mp4") else ""
+hero_video = '<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-hidden="true"><source src="assets/hero.mp4" type="video/mp4"></video>' if os.path.exists("assets/hero.mp4") else ""
 foto = os.path.exists("assets/leonardo.png")
 retrato = '<figure class="retrato reveal"><img src="assets/leonardo.png" alt="Leonardo Abdala" width="800" height="1000"></figure>' if foto else ""
 home = f"""
-<section class="hero">
+<section class="hero{' has-video' if hero_video else ''}">
   {hero_video}
   <canvas class="motes" aria-hidden="true"></canvas>
   <div class="wrap hero-grid">
